@@ -1,0 +1,33 @@
+<view class="todo-container">
+  <view class="todo-header">
+    <text class="todo-title">待办事项</text>
+  </view>
+
+  <view class="todo-input">
+    <input 
+      class="input" 
+      placeholder="请输入待办内容" 
+      value="{{inputValue}}" 
+      bindinput="onInput" 
+    />
+    <button class="add-btn" bindtap="addTodo">添加</button>
+  </view>
+
+  <view class="todo-list">
+    <view 
+      class="todo-item {{item.isDone ? 'done' : ''}}" 
+      wx:for="{{todoList}}" 
+      wx:key="id"
+    >
+      <view class="todo-content" bindtap="toggleTodo" data-id="{{item.id}}">
+        <view class="todo-checkbox">{{item.isDone ? '✓' : ''}}</view>
+        <text class="todo-text">{{item.content}}</text>
+      </view>
+      <button class="delete-btn" type="warn" size="mini" bindtap="deleteTodo" data-id="{{item.id}}">删除</button>
+    </view>
+    
+    <view class="empty-tip" wx:if="{{todoList.length === 0}}">
+      <text>暂无待办事项，点击添加按钮开始吧！</text>
+    </view>
+  </view>
+</view>
