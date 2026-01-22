@@ -1,4 +1,3 @@
-[README.md](https://github.com/user-attachments/files/24692869/README.md)
 # ROC曲线绘制工具
 
 本工具用于绘制ROC曲线并计算AUC值，适用于评估二分类模型的性能。

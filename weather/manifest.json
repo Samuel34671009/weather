@@ -1,0 +1,36 @@
+{
+  "name": "ROC曲线绘制工具",
+  "appid": "",
+  "description": "ROC曲线绘制与AUC计算工具",
+  "versionName": "1.0.0",
+  "versionCode": 1,
+  "transformPx": false,
+  "app-plus": {
+    "permissions": {
+      "android": {
+        "Permissions": [
+          "android.permission.INTERNET"
+        ]
+      },
+      "ios": {
+        "plist": {
+          "NSAppTransportSecurity": {
+            "NSAllowsArbitraryLoads": true
+          }
+        }
+      }
+    }
+  },
+  "mp-weixin": {
+    "appid": "",
+    "setting": {
+      "urlCheck": false
+    },
+    "usingComponents": true
+  },
+  "quickapp": {
+    "package": "com.example.roc",
+    "name": "ROC曲线绘制工具",
+    "icon": "/static/logo.png"
+  }
+}

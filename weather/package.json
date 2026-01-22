@@ -1,0 +1,24 @@
+{
+  "name": "roc-curve-tool",
+  "version": "1.0.0",
+  "description": "ROC曲线绘制与AUC计算工具 - uni-app项目",
+  "main": "main.js",
+  "scripts": {
+    "dev": "uni-app dev",
+    "build": "uni-app build"
+  },
+  "dependencies": {
+    "vue": "^2.6.11"
+  },
+  "devDependencies": {
+    "@dcloudio/uni-cli": "^2.0.0"
+  },
+  "keywords": [
+    "roc",
+    "auc",
+    "uni-app",
+    "machine-learning"
+  ],
+  "author": "",
+  "license": "MIT"
+}
